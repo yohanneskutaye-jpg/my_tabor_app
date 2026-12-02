@@ -1,0 +1,54 @@
+name: tabor
+description: My Tabor - EECMY Mekaneyesus Congregation App
+publish_to: 'none'
+version: 1.1.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_screenutil: ^5.9.3
+
+  # Networking
+  http: ^1.2.2
+  cached_network_image: ^3.4.1
+
+  # State & Storage
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+  # Firebase / Push Notifications
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.3
+  flutter_local_notifications: ^17.2.2
+
+  # Utilities
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/tabor_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1E2A6E"
+  adaptive_icon_foreground: "assets/images/tabor_logo.png"
+  remove_alpha_ios: true
+  web:
+    generate: false
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

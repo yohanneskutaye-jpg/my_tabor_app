@@ -1,0 +1,24 @@
+// ─────────────────────────────────────────────────────────────
+// android/build.gradle (ROOT)
+// WHY: With new declarative settings.gradle, the root
+// build.gradle no longer needs buildscript{} or classpath.
+// Plugins are declared in settings.gradle instead.
+// ─────────────────────────────────────────────────────────────
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

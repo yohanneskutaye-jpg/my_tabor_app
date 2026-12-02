@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- android/app/src/main/res/values/colors.xml -->
+<resources>
+    <!-- Matches TaborTheme.primary (#1E2A6E) -->
+    <color name="notification_color">#1E2A6E</color>
+
+    <!-- Background for adaptive app icon -->
+    <color name="ic_launcher_background">#1E2A6E</color>
+</resources>
